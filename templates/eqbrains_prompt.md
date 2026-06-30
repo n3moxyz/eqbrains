@@ -1,0 +1,1 @@
+Use EqBrains to produce an ENTER / WAIT / PASS public-equity memo. Gather current data first. Separate facts, inference, and speculation. Do not reference private portfolios or provide personalised allocation advice. If required data is missing, label it and cap confidence.

@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+secrets.*
+*.key
+*.pem
+*.sqlite
+*.db
+outputs/
+archive/
+cache/
+state/
+logs/
+.DS_Store
